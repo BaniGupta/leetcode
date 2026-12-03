@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/BaniGupta/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/BaniGupta/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/BaniGupta/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [1042-flower-planting-with-no-adjacent](https://github.com/BaniGupta/leetcode/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Binary Tree
 |  |
 | ------- |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/BaniGupta/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/BaniGupta/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1042-flower-planting-with-no-adjacent](https://github.com/BaniGupta/leetcode/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Memoization
 |  |
 | ------- |
@@ -273,4 +275,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/BaniGupta/leetcode/tree/master/0037-sudoku-solver) |
+## Graph Theory
+|  |
+| ------- |
+| [1042-flower-planting-with-no-adjacent](https://github.com/BaniGupta/leetcode/tree/master/1042-flower-planting-with-no-adjacent) |
+## Graph Coloring
+|  |
+| ------- |
+| [1042-flower-planting-with-no-adjacent](https://github.com/BaniGupta/leetcode/tree/master/1042-flower-planting-with-no-adjacent) |
 <!---LeetCode Topics End-->
